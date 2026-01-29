@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+body {
+    background-color: black;
+}
+
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 600px;
+    background-color: rgb(24, 24, 24);
+    padding: 30px;
+    position: fixed;
+    left: 200px;
+    top: 0;
+    width: 2210px;
+    margin: auto;
+    margin-left: -200px;
+}
+
+
+.logo {
+    width: 200px;
+    transition: 0.5s;
+    margin-left: -370px;
+}
+
+
+
+.logo:hover {
+    width: 215px;
+}
+
+
+
+.ul_li {
+    font-size: 30px;
+    display: flex;
+    gap: 100px;
+    margin-left: -1000px;
+}
+
+
+.ul_li a {
+    color: white;
+    transition: 0.5s;
+}
+
+
+.ul_li a:hover {
+    color: rgb(204, 0, 255);
+    font-size: 32px;
+}
+
+
+.tg_logo {
+    width: 45px;
+    transition: 0.5s;
+}
+
+
+
+.tg_logo:hover {
+    width: 50px;
+}
+
+
+.youtube_logo {
+    width: 50px;
+    transition: 0.5s;
+    margin-left: 200px;
+}
+
+
+
+.youtube_logo:hover {
+    width: 55px;
+}
+
+
+
+.box {
+    background-color: blueviolet;
+    width: 300px;
+    height: 400px;
+    color: white;
+    border-radius: 20px;
+    transition: 0.5s;
+    box-shadow: 5px 5px 5px 1px white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+.box:hover {
+    background-color: rgb(132, 0, 255);
+    margin-top: -10px;
+}
+
+
+.img_div {
+    margin: auto;
+    margin-left: 85px;
+    border-radius: 20px;
+    margin-top: 20px;
+    width: 120px;
+    transition: 0.5s;
+}
+
+
+.img_div:hover {
+    width: 130px;
+}
+
+
+.text_center {
+    text-align: center;
+    font-size: 40px;
+    margin-top: 10px;
+}
+
+
+
+.p_text_info {
+    font-size: 20px;
+    text-align: center;
+    color: rgb(230, 230, 230);
+}
+
+
+.text_h1 {
+    color: white;
+    font-size: 100px;
+    text-align: center;
+    margin-top: 200px;
+}
+
+
+.father_box {
+    display: flex;
+    margin-top: 100px;
+    justify-content: space-around;
+}
+
+
+
+.p-text {
+    color: rgb(196, 196, 196);
+    font-size: 30px;
+    text-align: center;
+}

@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: inherit;
+}
+
+
+
+body {
+    background-color: black;
+}
+
+
+.h1-video {
+    color: white;
+    font-size: 80px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+
+.display-box {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+    flex-wrap: wrap;
+    gap: 50px;
+}
